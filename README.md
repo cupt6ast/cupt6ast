@@ -7,7 +7,7 @@
 
 $\color{#fece89}{\text{⠀𓏲⠀}}\space\color{#8ae7e3}{\text{toast , asier , cup}}$ &nbsp;. . .
 <br> 
-$\color{#1c1d64}{\text{w2i}}\space\color{#ffffff}{\text{⏔}}\space\color{#fece89}{\text{bmf & c+h enc}}$
+$\color{#1c1d64}{\text{w2i}}\space\color{#ffffff}{\text{⏔}}\space\color{#fece89}{\text{bmf c+h enc}}$
 <br> 
 $\color{#59cbda}{\text{15 below iwec}}\space\color{#fece89}{\text{⠀𝜗𓏲⠀}}\space\color{#992014}{\text{sign ata}}$ ( ᵔᴗᵔ.
 <div>
