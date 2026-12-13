@@ -5,7 +5,7 @@
 
 <div align="center">
 
-$\color{#dfc55e}{\text{wip}}$
+$\color{#dfc55e}{\text{wip, have a cookie while ur are here}}$
 <div>
  
 
