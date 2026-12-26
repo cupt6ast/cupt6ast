@@ -5,7 +5,7 @@
 
 <div align="center">
 
-$\color{#dfc55e}{\text{wip, they are siblings coco & coca}}$
+$\color{#dfc55e}{\text{wip, they are siblings coco and coca}}$
 <div>
  
 <p align="center">
