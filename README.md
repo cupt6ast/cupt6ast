@@ -9,7 +9,7 @@ $\color{#dfc55e}{\text{wip, have a cookie while u are here}}$
 <div>
  
 <p align="center">
- <img src="https://imgur.com/a/elEMQ97.png">
+ <img src="https://imgur.com/PC7Zx2P.png"> width="50%"
 <br>
 
 
