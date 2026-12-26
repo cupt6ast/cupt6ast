@@ -5,7 +5,7 @@
 
 <div align="center">
 
-$\color{#dfc55e}{\text{wip, have a cookie while u are here}}$
+$\color{#dfc55e}{\text{wip, they are siblings coco & coca}}$
 <div>
  
 <p align="center">
