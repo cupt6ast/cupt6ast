@@ -1,12 +1,10 @@
 #
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=cupt6ast&color=4ba28f&label=hiyoo&style=plastic" />
+  <img src="https://komarev.com/ghpvc/?username=cupt6ast&color=dfc55e&label=hiyoo&style=plastic" />
 </p>
 
 <div align="center">
 
-$\color{#dfc55e}{\text{wip, they are siblings coco and coca}}$
-<div>
  
 <p align="center">
   <img src="https://imgur.com/PC7Zx2P.png" width="500">
