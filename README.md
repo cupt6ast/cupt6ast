@@ -1,13 +1,13 @@
-#
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=cupt6ast&color=dfc55e&label=hiyoo&style=plastic" />
+  <img src="https://komarev.com/ghpvc/?username=cupt6ast&color=ecf618&label=hiyoo&style=plastic" />
 </p>
 
 <div align="center">
 
  
 <p align="center">
-  <img src="https://imgur.com/PC7Zx2P.png" width="500">
+  <img src="https://imgur.com/BGbY4jg.png" width="900">
 </p>
 
 <br>
