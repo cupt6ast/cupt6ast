@@ -7,7 +7,7 @@
 
  
 <p align="center">
-  <img src="https://imgur.com/BGbY4jg.png" width="900">
+  <img src="https://imgur.com/nTATdnq.png" width="900">
 </p>
 
 <br>
